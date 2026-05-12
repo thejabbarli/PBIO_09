@@ -1,6 +1,14 @@
-import random
-import csv
+# s31522_2026.py
+# 2026-05-12
+# Random DNA sequence generator in FASTA format
+# Additional features:
+# 1. Batch mode - multiple sequences with unique IDs in one multi-FASTA file
+# 2. Configurable nucleotide distribution with validation
+# 3. Motif searching with 1-based position reporting
+# 4. Complementary and reverse complementary strands
+# 5. In silico transcription (T -> U)
 
+import random
 
 # ──────────────────────────────────────────────
 # Core functions
